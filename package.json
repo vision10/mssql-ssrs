@@ -27,8 +27,8 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "axios-ntlm2": "^1.5.3",
+    "axios-ntlm2": "^1.5.4",
     "dayjs": "^1.11.23",
-    "soap": "^1.14.2"
+    "soap": "^1.15.0"
   }
 }

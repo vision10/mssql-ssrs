@@ -1,9 +1,10 @@
 ## Change Log
 
 ### v2.5.0
-- requires Node.js >= 20.19.0 (required by `soap` 1.14)
-- replace `axios-ntlm` with `axios-ntlm2` for NTLM report requests
-- packages bump (`soap` 1.14.2, `axios-ntlm2` 1.5.3)
+- requires Node.js >= 20.19.0 (required by `soap`)
+- replace `axios-ntlm` with `axios-ntlm2` for NTLM report requests (`soap` uses `axios-ntlm2` too)
+- new NTLM options `forceNtlmV2` and `channelBinding` for SOAP calls and `ReportExecutionUrl`
+- packages bump (`soap` 1.15.0, `axios-ntlm2` 1.5.4, fixes NTLMv1)
 - publish workflow: Node 24, publish with `NPM_TOKEN` secret
 ### v2.4.9-v2.4.10
 - packages bump

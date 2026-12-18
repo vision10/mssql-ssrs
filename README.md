@@ -119,6 +119,10 @@ var serverConfig = {
 - `password`: '', (required)
 - `workstation`: '', (optional)
 - `domain`: '', (optional)
+- `forceNtlmV2`: false, (optional) always send an NTLMv2 response, even if the server does not advertise it (strict `LmCompatibilityLevel`)
+- `channelBinding`: false, (optional) send a TLS channel binding token, only for HTTPS servers with Extended Protection for Authentication enabled
+
+NTLMv2 is used automatically when the server asks for it. `forceNtlmV2` and `channelBinding` apply to SOAP calls and to `ReportExecutionUrl` (url access).
 
 #### Report Service Options
 
