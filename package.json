@@ -1,6 +1,6 @@
 {
   "name": "mssql-ssrs",
-  "version": "2.4.10",
+  "version": "2.5.0",
   "description": "Promise based api for MSSQL Reporting Services with ntlm and basic security",
   "author": "Sorin Muresan <sorinm025@gmail.com>",
   "keywords": [
@@ -17,7 +17,7 @@
   },
   "license": "MIT",
   "engines": {
-    "node": ">= 12"
+    "node": ">= 20.19.0"
   },
   "main": "index.js",
   "directories": {
@@ -27,8 +27,8 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "axios-ntlm": "^1.4.6",
+    "axios-ntlm2": "^1.5.3",
     "dayjs": "^1.11.23",
-    "soap": "^1.11.0"
+    "soap": "^1.14.2"
   }
 }
